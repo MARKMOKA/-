@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Message</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="start-screen" id="startscreen">
+        <h1>Future Message</h1>
+        <p>A message from 2035</p>
+        <button id="start">start</button>
+    </div>
+
+    <div class="name-screen" id="namescreen">
+        <h2>Enter Your Name</h2>
+        <input type="text" id="username" placeholder="Your Name" autocomplete="off">
+        <p id="error1" class="error-text"></p>
+        <button id="nextbtn">Next</button>
+    </div>
+
+    <div class="info-screen" id="infoscreen" style="display: none; text-align: center;">
+        <h2>Identity Verification</h2>
+        <input type="number" id="ageInput" placeholder="Age">
+        <input type="date" id="birthInput" placeholder="Birth Date">
+        <input type="text" id="jobInput" placeholder="Where do you work?">
+        <input type="text" id="uniInput" placeholder="University / College">
+        <label class="custom-file-upload" id="uploadLabel">
+            <input type="file" id="imageInput" accept="image/*">
+            Upload Profile Picture
+        </label>
+        <p id="error2" class="error-text"></p>
+        <button id="continuebtn">Initialize</button>
+    </div>
+
+    <div class="loading-screen" id="loadingscreen">
+        <h2>Connecting to 2035...</h2>
+        <div class="bar">
+            <div class="progress" id="progress"></div>
+        </div>
+    </div>
+
+    <div class="test" id="test">
+        <h2 id="welcometext"></h2>
+        <h2 id="Future" class="glitch">Future Message</h2>
+        <h3 id="system">Future Terminal</h3>
+        <p id="message"></p>
+        <p id="welcomeMessage" class="Future"></p>
+        <p id="database" class="system-text"></p>
+        <p id="identity" class="system-text"></p>
+        <p id="timeline" class="system-text"></p>
+        <p id="decrypt" class="decrypt"></p>
+        <p id="warning" class="warning"></p>
+        <p id="channel" class="channel"></p>
+        <p id="access" class="access"></p>
+        <p id="countdown" class="countdown"></p>
+        <p id="message2"></p>
+    </div>
+
+    <div class="profile-card" id="profileCard" style="display: none;">
+        <img id="cardImg" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile" class="profile-img">
+        
+        <div class="card-content">
+            <div class="card-header">تعريف البطاقة الشخصية</div>
+            <div class="card-body">
+                <p><strong>اسمك:</strong> <span id="cardName"></span></p>
+                <p><strong>كام سنه:</strong> <span id="cardAge"></span></p>
+                <p><strong>عيد ميلادك:</strong> <span id="cardBirth"></span></p>
+                <p><strong>شغال فين:</strong> <span id="cardJob"></span></p>
+                <p><strong>جامعه ايه:</strong> <span id="cardUni"></span></p>
+                <p><strong>انت رقم:</strong> <span id="cardID"></span></p>
+                <p><strong>الحالة :</strong> <span class="granted">زفت</span></p>
+            </div>
+            <div class="card-footer">تحت اشراف المبرمج Mark</div>
+        </div>
+    </div>
+
+    <div id="stars"></div>
+    <audio id="beep" src="beep.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
